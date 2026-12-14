@@ -1907,11 +1907,11 @@ ol {
 
 .page-top-section.set-bg {
     background-color: #101b16;
-    background-image: linear-gradient(
-        115deg, #214530, #153528, #101b16
-    ) !important;
-}
-
-.page-top-section .site-breadcrumb span {
-    color: #77e4a9;
+    background-image:
+        linear-gradient(rgba(16, 27, 22, 0.55), rgba(16, 27, 22, 0.55)),
+        linear-gradient(115deg, rgba(33, 69, 48, 0.75), rgba(21, 53, 40, 0.75)),
+        var(--page-top-bg);
+    background-blend-mode: overlay, normal, normal;
+    background-size: cover;
+    background-position: center;
 }
