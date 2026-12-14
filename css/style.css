@@ -1907,8 +1907,9 @@ ol {
 
 .page-top-section.set-bg {
     position: relative;
+    isolation: isolate;
     background-size: cover !important;
-    background-position: center center !important;
+    background-position: center !important;
     overflow: hidden;
 }
 
@@ -1916,8 +1917,10 @@ ol {
     content: "";
     position: absolute;
     inset: 0;
-    background: rgba(33, 69, 48, 0.35);
+    background: #258c50;
+    mix-blend-mode: color;
     z-index: 1;
+    pointer-events: none;
 }
 
 .page-top-section .page-info {
