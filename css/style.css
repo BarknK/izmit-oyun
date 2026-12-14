@@ -1904,3 +1904,14 @@ ol {
 .skip-link:focus{transform:translateY(0);outline:3px solid #009e56;}
 #main-content:focus{outline:none;}
 .contact-page h2{font-size:30px;}
+
+.page-top-section.set-bg {
+    background-color: #101b16;
+    background-image: linear-gradient(
+        115deg, #214530, #153528, #101b16
+    ) !important;
+}
+
+.page-top-section .site-breadcrumb span {
+    color: #77e4a9;
+}
