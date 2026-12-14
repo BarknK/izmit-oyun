@@ -1906,12 +1906,25 @@ ol {
 .contact-page h2{font-size:30px;}
 
 .page-top-section.set-bg {
-    background-color: #101b16;
-    background-image:
-        linear-gradient(rgba(16, 27, 22, 0.55), rgba(16, 27, 22, 0.55)),
-        linear-gradient(115deg, rgba(33, 69, 48, 0.75), rgba(21, 53, 40, 0.75)),
-        var(--page-top-bg);
-    background-blend-mode: overlay, normal, normal;
-    background-size: cover;
-    background-position: center;
+    position: relative;
+    background-size: cover !important;
+    background-position: center center !important;
+    overflow: hidden;
+}
+
+.page-top-section.set-bg::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(33, 69, 48, 0.35);
+    z-index: 1;
+}
+
+.page-top-section .page-info {
+    position: relative;
+    z-index: 2;
+}
+
+.page-top-section .site-breadcrumb span {
+    color: #77e4a9;
 }
